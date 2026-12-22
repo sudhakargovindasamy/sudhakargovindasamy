@@ -1,0 +1,125 @@
+{
+  "username": "sudhakargovindasamy",
+  "displayName": "SUDHAKAR",
+  "role": "AI & ML Engineer | Full Stack Developer",
+  "location": "Tamil Nadu, India",
+  "theme": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#F1E2DD", "#F7D3CC", "#F3A99E", "#EC6D62", "#E1141A", "#B70E14", "#7C080C"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#24100F", "#420B10", "#6B0F15", "#9E1218", "#D9141A", "#F24B4F", "#FF9A9C"]
+    }
+  },
+  "about": [
+    {
+      "message": "feat: build Universal Database Gateway (Spring Boot + React)",
+      "date": "today",
+      "branch": "HEAD -> main"
+    },
+    {
+      "message": "chore: curate reusable production modules in rough-work",
+      "date": "this week"
+    },
+    {
+      "message": "feat: ship Anandham Anbin Illam Management System",
+      "date": "this month"
+    },
+    {
+      "message": "feat: launch TNEA AI Counselor with RAG & RapidInsight Studio",
+      "date": "2026"
+    },
+    {
+      "message": "init: started building AI/ML & full-stack apps",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "Spring Boot", "slug": "springboot" },
+    { "name": "Python", "slug": "python" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Supabase", "slug": "supabase" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Streamlit", "slug": "streamlit" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" }
+  ],
+  "projects": [
+    {
+      "name": "tnea-ai-counselor",
+      "url": "https://github.com/sudhakargovindasamy/tnea-ai-counselor",
+      "description": "AI-powered engineering college guidance system for Tamil Nadu using RAG.",
+      "language": "Python",
+      "langColor": "#3572A5",
+      "tags": ["RAG", "AI/ML", "Education"]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/sudhakargovindasamy/Portfolio",
+      "description": "Personal portfolio showcasing AI/ML engineering and full-stack work.",
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "tags": ["React", "TypeScript", "Web"]
+    },
+    {
+      "name": "Interactive-AI-Story-Teller",
+      "url": "https://github.com/sudhakargovindasamy/Interactive-AI-Story-Teller-System",
+      "description": "AI storytelling app generating text, visuals, and audio narration.",
+      "language": "Python",
+      "langColor": "#3572A5",
+      "tags": ["Streamlit", "GenAI", "Audio"]
+    },
+    {
+      "name": "RapidInsight-Studio",
+      "url": "https://github.com/sudhakargovindasamy/RapidInsight-Studio",
+      "description": "Interactive analytics and rapid data exploration studio built with JS.",
+      "language": "JavaScript",
+      "langColor": "#F1E05A",
+      "tags": ["Analytics", "Dashboard", "JS"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "sub": "buildwithsudhakar",
+      "url": "https://buildwithsudhakar.vercel.app/",
+      "slug": "vercel"
+    },
+    {
+      "label": "GitHub",
+      "sub": "@sudhakargovindasamy",
+      "url": "https://github.com/sudhakargovindasamy",
+      "slug": "github"
+    },
+    {
+      "label": "Email",
+      "sub": "sudhakargovindasamy2004",
+      "url": "mailto:sudhakargovindasamy2004@gmail.com",
+      "slug": "gmail"
+    },
+    {
+      "label": "Projects",
+      "sub": "Explore all repos",
+      "url": "https://github.com/sudhakargovindasamy?tab=repositories",
+      "slug": "git"
+    }
+  ]
+}
