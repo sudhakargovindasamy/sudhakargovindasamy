@@ -184,8 +184,8 @@
       <line x1="0" y1="242" x2="760" y2="242" stroke="#E4DAD6" stroke-width="1"/>
       <text class="mono" x="0" y="274" fill="#665E66" font-size="12" letter-spacing="1">TAMIL NADU, INDIA</text>
       <text class="mono" x="210" y="274" fill="#9B929A" font-size="12">•</text>
-      <text class="mono" x="230" y="274" fill="#121016" font-size="12" font-weight="700">173<tspan fill="#665E66" font-weight="400"> CONTRIB</tspan></text>
-      <text class="mono" x="372" y="274" fill="#121016" font-size="12" font-weight="700">165<tspan fill="#665E66" font-weight="400"> COMMITS</tspan></text>
+      <text class="mono" x="230" y="274" fill="#121016" font-size="12" font-weight="700">175<tspan fill="#665E66" font-weight="400"> CONTRIB</tspan></text>
+      <text class="mono" x="372" y="274" fill="#121016" font-size="12" font-weight="700">167<tspan fill="#665E66" font-weight="400"> COMMITS</tspan></text>
       <text class="mono" x="502" y="274" fill="#121016" font-size="12" font-weight="700">13<tspan fill="#665E66" font-weight="400"> REPOS</tspan></text>
       <text class="mono" x="612" y="274" fill="#121016" font-size="12" font-weight="700">2<tspan fill="#665E66" font-weight="400"> FOLLOWERS</tspan></text>
     </g>

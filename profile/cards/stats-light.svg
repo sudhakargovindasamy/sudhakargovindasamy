@@ -114,8 +114,44 @@
       <stop offset="100%" stop-color="#FF4D70"/>
     </linearGradient>
   
-    <text x="36" y="44" fill="#7A5E5A" font-size="14" letter-spacing="1.5">GITHUB STATS</text>
-    <text x="594" y="44" text-anchor="end" fill="#E1141A" font-size="12">LOG SCALE</text>
-    <rect class="dr" style="animation-delay:0.10s" x="60" y="258" width="36" height="16" rx="3.5" fill="#F7C6BF"/><rect class="dr" style="animation-delay:0.14s" x="60" y="238" width="36" height="16" rx="3.5" fill="#F7C6BF"/><rect class="dr" style="animation-delay:0.18s" x="60" y="218" width="36" height="16" rx="3.5" fill="#F7C6BF"/><rect class="dr" style="animation-delay:0.22s" x="60" y="198" width="36" height="16" rx="3.5" fill="#F08A80"/><rect class="dr" style="animation-delay:0.26s" x="60" y="178" width="36" height="16" rx="3.5" fill="#F08A80"/><rect class="dr" style="animation-delay:0.30s" x="60" y="158" width="36" height="16" rx="3.5" fill="#E1141A"/><rect class="dr" style="animation-delay:0.34s" x="60" y="138" width="36" height="16" rx="3.5" fill="#E1141A"/><rect class="dr" style="animation-delay:0.38s" x="60" y="118" width="36" height="16" rx="3.5" fill="#E1141A"/><rect class="dr" style="animation-delay:0.42s" x="60" y="98" width="36" height="16" rx="3.5" fill="#9A0B10"/><rect class="dr" style="animation-delay:0.46s" x="60" y="78" width="36" height="16" rx="3.5" fill="#9A0B10"/><text class="sl" style="animation-delay:0.35s" x="78" y="66" text-anchor="middle" fill="#1E0B0C" font-size="18" font-weight="700">166</text><text x="78" y="304" text-anchor="middle" fill="#7A5E5A" font-size="13">Commits</text><rect x="164" y="262" width="36" height="16" rx="3.5" fill="#F1E2DD"/><text class="sl" style="animation-delay:0.43s" x="182" y="246" text-anchor="middle" fill="#1E0B0C" font-size="18" font-weight="700">0</text><text x="182" y="304" text-anchor="middle" fill="#7A5E5A" font-size="13">PRs</text><rect x="268" y="262" width="36" height="16" rx="3.5" fill="#F1E2DD"/><text class="sl" style="animation-delay:0.51s" x="286" y="246" text-anchor="middle" fill="#1E0B0C" font-size="18" font-weight="700">0</text><text x="286" y="304" text-anchor="middle" fill="#7A5E5A" font-size="13">Issues</text><rect class="dr" style="animation-delay:0.40s" x="372" y="258" width="36" height="16" rx="3.5" fill="#F7C6BF"/><text class="sl" style="animation-delay:0.59s" x="390" y="246" text-anchor="middle" fill="#1E0B0C" font-size="18" font-weight="700">1</text><text x="390" y="304" text-anchor="middle" fill="#7A5E5A" font-size="13">Stars</text><rect class="dr" style="animation-delay:0.50s" x="476" y="258" width="36" height="16" rx="3.5" fill="#F7C6BF"/><rect class="dr" style="animation-delay:0.54s" x="476" y="238" width="36" height="16" rx="3.5" fill="#F7C6BF"/><rect class="dr" style="animation-delay:0.58s" x="476" y="218" width="36" height="16" rx="3.5" fill="#F7C6BF"/><rect class="dr" style="animation-delay:0.62s" x="476" y="198" width="36" height="16" rx="3.5" fill="#F08A80"/><rect class="dr" style="animation-delay:0.66s" x="476" y="178" width="36" height="16" rx="3.5" fill="#F08A80"/><text class="sl" style="animation-delay:0.67s" x="494" y="166" text-anchor="middle" fill="#1E0B0C" font-size="18" font-weight="700">13</text><text x="494" y="304" text-anchor="middle" fill="#7A5E5A" font-size="13">Repos</text>
+  </defs>
+  <g clip-path="url(#clip-stat-light)">
+    <rect x="1" y="1" width="628" height="348" rx="20" fill="url(#bg-stat-light)"/>
+    <rect x="1" y="1" width="628" height="348" fill="url(#dots-stat-light)"/>
+    <rect x="1" y="1" width="628" height="348" fill="url(#spot-stat-light)"/>
+    
+    <text class="mono" x="34" y="42" fill="#665E66" font-size="12" letter-spacing="1.8">GITHUB TELEMETRY</text>
+    <text class="mono" x="596" y="42" text-anchor="end" fill="#FF4D70" font-size="11" font-weight="700">LOG SCALE</text>
+    <line x1="34" y1="282" x2="596" y2="282" stroke="#E4DAD6" stroke-width="1" stroke-dasharray="3 6" opacity="0.7"/><line x1="34" y1="222" x2="596" y2="222" stroke="#E4DAD6" stroke-width="1" stroke-dasharray="3 6" opacity="0.7"/><line x1="34" y1="162" x2="596" y2="162" stroke="#E4DAD6" stroke-width="1" stroke-dasharray="3 6" opacity="0.7"/><line x1="34" y1="102" x2="596" y2="102" stroke="#E4DAD6" stroke-width="1" stroke-dasharray="3 6" opacity="0.7"/>
+    
+      <rect x="76" y="102" width="44" height="180" rx="10" fill="#F3EEEC" opacity="0.55"/>
+      <rect class="by" style="animation-delay:0.08s" x="76" y="102" width="44" height="180" rx="10" fill="url(#meterGrad-light)"/>
+      <text class="disp fu" style="animation-delay:0.25s" x="98" y="90" text-anchor="middle" fill="#121016" font-size="22" font-weight="700">167</text>
+      <text class="mono" x="98" y="310" text-anchor="middle" fill="#665E66" font-size="11" letter-spacing="1">COMMITS</text>
+    
+      <rect x="184" y="102" width="44" height="180" rx="10" fill="#F3EEEC" opacity="0.55"/>
+      <rect class="by" style="animation-delay:0.18s" x="184" y="276" width="44" height="6" rx="10" fill="url(#meterGrad-light)"/>
+      <text class="disp fu" style="animation-delay:0.33s" x="206" y="264" text-anchor="middle" fill="#121016" font-size="22" font-weight="700">0</text>
+      <text class="mono" x="206" y="310" text-anchor="middle" fill="#665E66" font-size="11" letter-spacing="1">PRs</text>
+    
+      <rect x="292" y="102" width="44" height="180" rx="10" fill="#F3EEEC" opacity="0.55"/>
+      <rect class="by" style="animation-delay:0.28s" x="292" y="276" width="44" height="6" rx="10" fill="url(#meterGrad-light)"/>
+      <text class="disp fu" style="animation-delay:0.41s" x="314" y="264" text-anchor="middle" fill="#121016" font-size="22" font-weight="700">0</text>
+      <text class="mono" x="314" y="310" text-anchor="middle" fill="#665E66" font-size="11" letter-spacing="1">ISSUES</text>
+    
+      <rect x="400" y="102" width="44" height="180" rx="10" fill="#F3EEEC" opacity="0.55"/>
+      <rect class="by" style="animation-delay:0.38s" x="400" y="258" width="44" height="24" rx="10" fill="url(#meterGrad-light)"/>
+      <text class="disp fu" style="animation-delay:0.49s" x="422" y="246" text-anchor="middle" fill="#121016" font-size="22" font-weight="700">1</text>
+      <text class="mono" x="422" y="310" text-anchor="middle" fill="#665E66" font-size="11" letter-spacing="1">STARS</text>
+    
+      <rect x="508" y="102" width="44" height="180" rx="10" fill="#F3EEEC" opacity="0.55"/>
+      <rect class="by" style="animation-delay:0.48s" x="508" y="189" width="44" height="93" rx="10" fill="url(#meterGrad-light)"/>
+      <text class="disp fu" style="animation-delay:0.57s" x="530" y="177" text-anchor="middle" fill="#121016" font-size="22" font-weight="700">13</text>
+      <text class="mono" x="530" y="310" text-anchor="middle" fill="#665E66" font-size="11" letter-spacing="1">REPOS</text>
+    
+  
+    <rect x="40" y="1" width="550" height="1.5" fill="url(#topSpec-stat-light)"/>
+  </g>
+  <rect x="1" y="1" width="628" height="348" rx="20" fill="none" stroke="#E4DAD6" stroke-width="1.5"/>
   
 </svg>

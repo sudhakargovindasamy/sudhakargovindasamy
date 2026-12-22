@@ -108,10 +108,22 @@
       <rect x="1" y="1" width="628" height="348" rx="20"/>
     </clipPath>
     
-      <g class="sl" style="animation-delay:0.20s">
-        <rect x="306" y="89" width="14" height="14" rx="3" fill="#FF5A5E"/>
-        <text x="332" y="101" fill="#FBF3EC" font-size="14" font-weight="700">Jupyter Notebook</text>
-        <text x="594" y="101" text-anchor="end" fill="#A98F8B" font-size="13">93.1%</text>
+  </defs>
+  <g clip-path="url(#clip-lang-dark)">
+    <rect x="1" y="1" width="628" height="348" rx="20" fill="url(#bg-lang-dark)"/>
+    <rect x="1" y="1" width="628" height="348" fill="url(#dots-lang-dark)"/>
+    <rect x="1" y="1" width="628" height="348" fill="url(#spot-lang-dark)"/>
+    
+    <text class="mono" x="34" y="42" fill="#9A9AAA" font-size="12" letter-spacing="1.8">LANGUAGE MIX</text>
+    <text class="mono" x="596" y="42" text-anchor="end" fill="#FF6B88" font-size="11" font-weight="700">PUBLIC REPOS</text>
+    <rect x="34" y="68" width="562" height="14" rx="7" fill="#13131D"/><rect class="bx" style="animation-delay:0.10s" x="34" y="68" width="527" height="14" rx="7" fill="#FF2D55"/><rect class="bx" style="animation-delay:0.18s" x="563" y="68" width="19" height="14" rx="2" fill="#FF6B88"/><rect class="bx" style="animation-delay:0.26s" x="584" y="68" width="7" height="14" rx="2" fill="#E1527A"/><rect class="bx" style="animation-delay:0.34s" x="593" y="68" width="3" height="14" rx="2" fill="#A83254"/>
+    
+      <g class="fu" style="animation-delay:0.15s">
+        <circle cx="42" cy="118" r="4.5" fill="#FF2D55"/>
+        <text class="disp" x="56" y="122" fill="#F5F5F7" font-size="14.5" font-weight="700">Jupyter Notebook</text>
+        <text class="mono" x="596" y="122" text-anchor="end" fill="#9A9AAA" font-size="13">93.1%</text>
+        <rect x="34" y="132" width="562" height="5" rx="2.5" fill="#13131D"/>
+        <rect class="bx" style="animation-delay:0.20s" x="34" y="132" width="523" height="5" rx="2.5" fill="#FF2D55"/>
       </g>
       <g class="fu" style="animation-delay:0.24s">
         <circle cx="42" cy="162" r="4.5" fill="#FF6B88"/>
