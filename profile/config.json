@@ -1,34 +1,55 @@
 {
   "username": "sudhakargovindasamy",
-  "displayName": "SUDHAKAR",
-  "role": "AI & ML Engineer | Full Stack Developer",
+  "displayName": "SUDHAKAR G",
+  "badge": "AI & ML ENGINEER  •  FULL STACK DEVELOPER",
+  "role": "Building intelligent systems & cinematic web experiences.",
+  "typingText": "RAG Pipelines  •  Spring Boot APIs  •  React & TypeScript  •  Cloud DBs",
   "location": "Tamil Nadu, India",
+  "status": "OPEN TO BUILD & COLLABORATE",
   "theme": {
-    "light": {
-      "bg": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-      "avatarShades": ["#F1E2DD", "#F7D3CC", "#F3A99E", "#EC6D62", "#E1141A", "#B70E14", "#7C080C"]
-    },
     "dark": {
-      "bg": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "muted": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-      "avatarShades": ["#24100F", "#420B10", "#6B0F15", "#9E1218", "#D9141A", "#F24B4F", "#FF9A9C"]
+      "canvas": "#07070C",
+      "card": "#0D0D14",
+      "cardSoft": "#13131D",
+      "border": "#242432",
+      "borderGlow": "#FF2D55",
+      "text": "#F5F5F7",
+      "muted": "#9A9AAA",
+      "dim": "#5E5E70",
+      "accent": "#FF2D55",
+      "accentDeep": "#9E0B22",
+      "accentSoft": "#FF6B88",
+      "emerald": "#10B981",
+      "dotGrid": "#FFFFFF",
+      "dotOpacity": "0.045",
+      "heat": ["#161621", "#3B0D18", "#731126", "#C81438", "#FF2D55"]
+    },
+    "light": {
+      "canvas": "#F7F4F2",
+      "card": "#FFFFFF",
+      "cardSoft": "#F3EEEC",
+      "border": "#E4DAD6",
+      "borderGlow": "#D8143A",
+      "text": "#121016",
+      "muted": "#665E66",
+      "dim": "#9B929A",
+      "accent": "#D8143A",
+      "accentDeep": "#8F0A24",
+      "accentSoft": "#FF4D70",
+      "emerald": "#059669",
+      "dotGrid": "#121016",
+      "dotOpacity": "0.045",
+      "heat": ["#EFE7E4", "#F9C5CE", "#F27B91", "#D8143A", "#8F0A24"]
     }
   },
   "about": [
     {
-      "message": "feat: build Universal Database Gateway (Spring Boot + React)",
+      "message": "feat: Universal Database Gateway (Spring Boot 4 + React + Monaco)",
       "date": "today",
       "branch": "HEAD -> main"
     },
     {
-      "message": "chore: curate reusable production modules in rough-work",
+      "message": "chore: curate reusable production modules inside rough-work",
       "date": "this week"
     },
     {
@@ -36,11 +57,11 @@
       "date": "this month"
     },
     {
-      "message": "feat: launch TNEA AI Counselor with RAG & RapidInsight Studio",
+      "message": "feat: launch TNEA AI Counselor (RAG) & RapidInsight Studio",
       "date": "2026"
     },
     {
-      "message": "init: started building AI/ML & full-stack apps",
+      "message": "init: crafting AI/ML pipelines & full-stack web products",
       "date": "2025"
     }
   ],
@@ -66,7 +87,7 @@
     {
       "name": "tnea-ai-counselor",
       "url": "https://github.com/sudhakargovindasamy/tnea-ai-counselor",
-      "description": "AI-powered engineering college guidance system for Tamil Nadu using RAG.",
+      "description": "AI-powered engineering college guidance system for Tamil Nadu built using Retrieval-Augmented Generation.",
       "language": "Python",
       "langColor": "#3572A5",
       "tags": ["RAG", "AI/ML", "Education"]
@@ -74,7 +95,7 @@
     {
       "name": "Portfolio",
       "url": "https://github.com/sudhakargovindasamy/Portfolio",
-      "description": "Personal portfolio showcasing AI/ML engineering and full-stack work.",
+      "description": "Personal portfolio website showcasing AI/ML engineering and full-stack software development work.",
       "language": "TypeScript",
       "langColor": "#3178C6",
       "tags": ["React", "TypeScript", "Web"]
@@ -82,7 +103,7 @@
     {
       "name": "Interactive-AI-Story-Teller",
       "url": "https://github.com/sudhakargovindasamy/Interactive-AI-Story-Teller-System",
-      "description": "AI storytelling app generating text, visuals, and audio narration.",
+      "description": "Interactive GenAI storytelling studio generating cohesive stories, visuals, and narrated audio.",
       "language": "Python",
       "langColor": "#3572A5",
       "tags": ["Streamlit", "GenAI", "Audio"]
@@ -90,7 +111,7 @@
     {
       "name": "RapidInsight-Studio",
       "url": "https://github.com/sudhakargovindasamy/RapidInsight-Studio",
-      "description": "Interactive analytics and rapid data exploration studio built with JS.",
+      "description": "High-speed analytics and interactive data exploration studio crafted with JavaScript.",
       "language": "JavaScript",
       "langColor": "#F1E05A",
       "tags": ["Analytics", "Dashboard", "JS"]
@@ -99,7 +120,7 @@
   "links": [
     {
       "label": "Portfolio",
-      "sub": "buildwithsudhakar",
+      "sub": "buildwithsudhakar.vercel.app",
       "url": "https://buildwithsudhakar.vercel.app/",
       "slug": "vercel"
     },
@@ -116,8 +137,8 @@
       "slug": "gmail"
     },
     {
-      "label": "Projects",
-      "sub": "Explore all repos",
+      "label": "All Repos",
+      "sub": "Browse source code",
       "url": "https://github.com/sudhakargovindasamy?tab=repositories",
       "slug": "git"
     }
