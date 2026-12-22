@@ -54,7 +54,7 @@
       <g class="sl" style="animation-delay:0.20s">
         <rect x="306" y="89" width="14" height="14" rx="3" fill="#9A0B10"/>
         <text x="332" y="101" fill="#1E0B0C" font-size="14" font-weight="700">Jupyter Notebook</text>
-        <text x="594" y="101" text-anchor="end" fill="#7A5E5A" font-size="13">93.2%</text>
+        <text x="594" y="101" text-anchor="end" fill="#7A5E5A" font-size="13">93.1%</text>
       </g>
       <g class="sl" style="animation-delay:0.30s">
         <rect x="306" y="131" width="14" height="14" rx="3" fill="#E1141A"/>
