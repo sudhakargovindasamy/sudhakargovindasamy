@@ -116,40 +116,40 @@
     
     <text class="mono" x="34" y="42" fill="#665E66" font-size="12" letter-spacing="1.8">LANGUAGE MIX</text>
     <text class="mono" x="596" y="42" text-anchor="end" fill="#FF4D70" font-size="11" font-weight="700">PUBLIC REPOS</text>
-    <rect x="34" y="68" width="562" height="14" rx="7" fill="#F3EEEC"/><rect class="bx" style="animation-delay:0.10s" x="34" y="68" width="526" height="14" rx="7" fill="#D8143A"/><rect class="bx" style="animation-delay:0.18s" x="562" y="68" width="20" height="14" rx="2" fill="#FF4D70"/><rect class="bx" style="animation-delay:0.26s" x="584" y="68" width="8" height="14" rx="2" fill="#E1527A"/><rect class="bx" style="animation-delay:0.34s" x="594" y="68" width="2" height="14" rx="2" fill="#A83254"/>
+    <rect x="34" y="68" width="562" height="14" rx="7" fill="#F3EEEC"/><rect class="bx" style="animation-delay:0.10s" x="34" y="68" width="521" height="14" rx="7" fill="#D8143A"/><rect class="bx" style="animation-delay:0.18s" x="557" y="68" width="22" height="14" rx="2" fill="#FF4D70"/><rect class="bx" style="animation-delay:0.26s" x="581" y="68" width="10" height="14" rx="2" fill="#E1527A"/><rect class="bx" style="animation-delay:0.34s" x="593" y="68" width="3" height="14" rx="2" fill="#A83254"/>
     
       <g class="fu" style="animation-delay:0.15s">
         <circle cx="42" cy="118" r="4.5" fill="#D8143A"/>
         <text class="disp" x="56" y="122" fill="#121016" font-size="14.5" font-weight="700">Jupyter Notebook</text>
-        <text class="mono" x="596" y="122" text-anchor="end" fill="#665E66" font-size="13">92.8%</text>
+        <text class="mono" x="596" y="122" text-anchor="end" fill="#665E66" font-size="13">91.7%</text>
         <rect x="34" y="132" width="562" height="5" rx="2.5" fill="#F3EEEC"/>
-        <rect class="bx" style="animation-delay:0.20s" x="34" y="132" width="522" height="5" rx="2.5" fill="#D8143A"/>
+        <rect class="bx" style="animation-delay:0.20s" x="34" y="132" width="515" height="5" rx="2.5" fill="#D8143A"/>
       </g>
       <g class="fu" style="animation-delay:0.24s">
         <circle cx="42" cy="162" r="4.5" fill="#FF4D70"/>
         <text class="disp" x="56" y="166" fill="#121016" font-size="14.5" font-weight="700">JavaScript</text>
-        <text class="mono" x="596" y="166" text-anchor="end" fill="#665E66" font-size="13">3.5%</text>
+        <text class="mono" x="596" y="166" text-anchor="end" fill="#665E66" font-size="13">3.9%</text>
         <rect x="34" y="176" width="562" height="5" rx="2.5" fill="#F3EEEC"/>
-        <rect class="bx" style="animation-delay:0.30s" x="34" y="176" width="20" height="5" rx="2.5" fill="#FF4D70"/>
+        <rect class="bx" style="animation-delay:0.30s" x="34" y="176" width="22" height="5" rx="2.5" fill="#FF4D70"/>
       </g>
       <g class="fu" style="animation-delay:0.33s">
         <circle cx="42" cy="206" r="4.5" fill="#E1527A"/>
         <text class="disp" x="56" y="210" fill="#121016" font-size="14.5" font-weight="700">Java</text>
-        <text class="mono" x="596" y="210" text-anchor="end" fill="#665E66" font-size="13">1.4%</text>
+        <text class="mono" x="596" y="210" text-anchor="end" fill="#665E66" font-size="13">1.8%</text>
         <rect x="34" y="220" width="562" height="5" rx="2.5" fill="#F3EEEC"/>
-        <rect class="bx" style="animation-delay:0.40s" x="34" y="220" width="8" height="5" rx="2.5" fill="#E1527A"/>
+        <rect class="bx" style="animation-delay:0.40s" x="34" y="220" width="10" height="5" rx="2.5" fill="#E1527A"/>
       </g>
       <g class="fu" style="animation-delay:0.42s">
         <circle cx="42" cy="250" r="4.5" fill="#A83254"/>
-        <text class="disp" x="56" y="254" fill="#121016" font-size="14.5" font-weight="700">CSS</text>
-        <text class="mono" x="596" y="254" text-anchor="end" fill="#665E66" font-size="13">0.7%</text>
+        <text class="disp" x="56" y="254" fill="#121016" font-size="14.5" font-weight="700">Python</text>
+        <text class="mono" x="596" y="254" text-anchor="end" fill="#665E66" font-size="13">0.8%</text>
         <rect x="34" y="264" width="562" height="5" rx="2.5" fill="#F3EEEC"/>
         <rect class="bx" style="animation-delay:0.50s" x="34" y="264" width="8" height="5" rx="2.5" fill="#A83254"/>
       </g>
       <g class="fu" style="animation-delay:0.51s">
         <circle cx="42" cy="294" r="4.5" fill="#9B929A"/>
-        <text class="disp" x="56" y="298" fill="#121016" font-size="14.5" font-weight="700">Python</text>
-        <text class="mono" x="596" y="298" text-anchor="end" fill="#665E66" font-size="13">0.7%</text>
+        <text class="disp" x="56" y="298" fill="#121016" font-size="14.5" font-weight="700">CSS</text>
+        <text class="mono" x="596" y="298" text-anchor="end" fill="#665E66" font-size="13">0.8%</text>
         <rect x="34" y="308" width="562" height="5" rx="2.5" fill="#F3EEEC"/>
         <rect class="bx" style="animation-delay:0.60s" x="34" y="308" width="8" height="5" rx="2.5" fill="#9B929A"/>
       </g>
